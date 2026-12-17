@@ -3,7 +3,7 @@
     "schemaVersion": 1,
     "school": "Bronx High School of Science",
     "source": "psal",
-    "lastSynced": "2026-12-17T08:36:31-05:00",
+    "lastSynced": "2026-12-17T13:47:14-05:00",
     "notes": "Collected automatically from public pages on psal.org. Unofficial — PSAL's website is the official source.",
     "seasons": [
       {
@@ -41,15 +41,15 @@
       "detailPagesChecked": 0,
       "scoresFound": 0,
       "playedGamesStillWithoutScore": 8,
-      "scoresFromTeamSchedules": 165,
+      "scoresFromTeamSchedules": 166,
       "scoreConflicts": 0,
       "coverageComplete": false,
       "coverageIssues": [
-        "13 team schedule(s) not read in over 48 h: 014, 016, 020, 022, 028, 030, 031, 036, 040, 053, 055, 056, 061"
+        "13 team schedule(s) not read in over 48 h: 016, 020, 022, 028, 030, 031, 036, 040, 053, 055, 056, 061, 064"
       ],
-      "requests": 56,
+      "requests": 65,
       "lastFullRefresh": "2026-12-17T08:36:31-05:00",
-      "lastDiscovery": "2026-12-16T13:11:48-05:00",
+      "lastDiscovery": "2026-12-17T13:47:14-05:00",
       "teams": {
         "067": {
           "gender": "Boys",
@@ -57,7 +57,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Badminton",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 15,
           "games": 15,
           "gamesInWindow": 11,
@@ -81,7 +81,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Bowling",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 11,
           "games": 11,
           "gamesInWindow": 7,
@@ -93,7 +93,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Bowling",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 6,
@@ -105,7 +105,7 @@
           "type": "boys",
           "division": "Bronx Science",
           "sport": "Cross Country",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 13,
           "games": 12,
           "gamesInWindow": 8,
@@ -117,7 +117,7 @@
           "type": "girls",
           "division": "Bronx Science",
           "outOfRange": 0,
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 11,
           "games": 11,
           "gamesInWindow": 8,
@@ -129,7 +129,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Fencing",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 11,
           "games": 11,
           "gamesInWindow": 10,
@@ -153,7 +153,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Golf",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 7,
@@ -177,7 +177,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Soccer",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 16,
           "games": 16,
           "gamesInWindow": 10,
@@ -201,7 +201,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Soccer",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 18,
           "games": 18,
           "gamesInWindow": 10,
@@ -213,7 +213,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Swimming",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 10,
@@ -225,7 +225,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Swimming",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 14,
           "games": 14,
           "gamesInWindow": 11,
@@ -237,7 +237,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Tennis",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 16,
           "games": 16,
           "gamesInWindow": 10,
@@ -248,9 +248,9 @@
           "level": "Varsity",
           "type": "boys v",
           "division": "Bronx Science",
-          "readAt": "2026-12-07T13:05:54-05:00",
-          "rows": 0,
-          "games": 0,
+          "readAt": "2026-12-17T13:47:14-05:00",
+          "rows": 10,
+          "games": 10,
           "gamesInWindow": 0,
           "sport": "Tennis",
           "outOfRange": 0
@@ -261,7 +261,7 @@
           "type": "girls JV",
           "division": "Bronx Science",
           "sport": "Volleyball",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 9,
@@ -273,7 +273,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Volleyball",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 16,
           "games": 16,
           "gamesInWindow": 12,
@@ -297,7 +297,7 @@
           "type": "girls JV",
           "division": "Bronx Science",
           "sport": "Basketball",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 11,
           "games": 11,
           "gamesInWindow": 11,
@@ -309,7 +309,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Basketball",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 19,
           "games": 19,
           "gamesInWindow": 19,
@@ -321,7 +321,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Basketball",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 19,
           "games": 19,
           "gamesInWindow": 19,
@@ -333,7 +333,7 @@
           "type": "boys JV",
           "division": "Bronx Science",
           "sport": "Basketball",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 10,
@@ -345,7 +345,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Gymnastics",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 12,
           "games": 12,
           "gamesInWindow": 12,
@@ -357,7 +357,7 @@
           "type": "girls",
           "division": "Bronx Science",
           "outOfRange": 0,
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 2,
           "games": 2,
           "gamesInWindow": 2,
@@ -369,7 +369,7 @@
           "type": "boys",
           "division": "Bronx Science",
           "outOfRange": 0,
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 9,
@@ -381,7 +381,7 @@
           "type": "girls v",
           "division": "Bronx Science",
           "sport": "Table Tennis",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 10,
@@ -393,7 +393,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Table Tennis",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 10,
           "games": 10,
           "gamesInWindow": 10,
@@ -405,7 +405,7 @@
           "type": "boys v",
           "division": "Bronx Science",
           "sport": "Wrestling",
-          "readAt": "2026-12-17T08:36:31-05:00",
+          "readAt": "2026-12-17T13:47:14-05:00",
           "rows": 9,
           "games": 9,
           "gamesInWindow": 9,
@@ -570,7 +570,7 @@
       },
       "changes": {
         "added": 10,
-        "updated": 0,
+        "updated": 1,
         "rescheduled": 0,
         "markedCanceled": 0,
         "kept": 0,
@@ -579,7 +579,7 @@
       "warnings": []
     },
     "dayNotes": {},
-    "dataHash": "a40b3842a7914572"
+    "dataHash": "e2bdb680253a3e2a"
   },
   "games": [
     {
@@ -5846,7 +5846,7 @@
           "team"
         ]
       },
-      "missingRuns": 71
+      "missingRuns": 72
     },
     {
       "id": "psal-054-503546",
@@ -6072,7 +6072,7 @@
           "team"
         ]
       },
-      "missingRuns": 45
+      "missingRuns": 46
     },
     {
       "id": "psal-001-s20261128-john-jay-campus",
@@ -7650,7 +7650,7 @@
       "location": "Walton HS - Pool",
       "status": "final",
       "score": {
-        "bxsci": 0,
+        "bxsci": 43,
         "opponent": 0
       },
       "resultText": null,
@@ -7664,9 +7664,9 @@
           "calendar",
           "team"
         ],
+        "scoreSource": "team",
         "checkedAt": "2026-12-17T01:21:44-05:00",
-        "checks": 2,
-        "scoreSource": "detail"
+        "checks": 2
       }
     },
     {
@@ -9841,6 +9841,32 @@
       }
     },
     {
+      "id": "psal-014-515460",
+      "date": "2027-03-22",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "High School of American Studies at Lehman College",
+      "event": null,
+      "round": null,
+      "homeAway": "home",
+      "location": "Williamsbridge Oval Tennis Courts",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515460",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515460",
+        "teamCode": "014",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
       "id": "psal-006-512860",
       "date": "2027-03-23",
       "time": "16:00",
@@ -10049,6 +10075,32 @@
       }
     },
     {
+      "id": "psal-014-515462",
+      "date": "2027-03-24",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Hunter College",
+      "event": null,
+      "round": null,
+      "homeAway": "away",
+      "location": "Central Park Tennis Courts 1",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515462",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515462",
+        "teamCode": "014",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
       "id": "psal-061-514665",
       "date": "2027-03-25",
       "time": "16:00",
@@ -10231,6 +10283,32 @@
       }
     },
     {
+      "id": "psal-014-515465",
+      "date": "2027-03-29",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Beacon",
+      "event": null,
+      "round": null,
+      "homeAway": "away",
+      "location": "Riverside Drive . Tennis Courts 1",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515465",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515465",
+        "teamCode": "014",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
       "id": "psal-061-514668",
       "date": "2027-03-30",
       "time": "16:00",
@@ -10381,6 +10459,32 @@
         "gameId": "513871",
         "url": "https://www.psal.org/games/game-detail.aspx#022/513871",
         "teamCode": "022",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
+      "id": "psal-014-515469",
+      "date": "2027-03-31",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Stuyvesant",
+      "event": null,
+      "round": null,
+      "homeAway": "away",
+      "location": "Hudson River Park: Tennis",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515469",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515469",
+        "teamCode": "014",
         "sources": [
           "team"
         ]
@@ -10985,6 +11089,32 @@
       }
     },
     {
+      "id": "psal-014-515472",
+      "date": "2027-04-09",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Aviation Career & Technical Education",
+      "event": null,
+      "round": null,
+      "homeAway": "home",
+      "location": "Williamsbridge Oval Tennis Courts",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515472",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515472",
+        "teamCode": "014",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
       "id": "psal-006-512880",
       "date": "2027-04-10",
       "time": "13:30",
@@ -11135,6 +11265,32 @@
         "gameId": "514264",
         "url": "https://www.psal.org/games/game-detail.aspx#036/514264",
         "teamCode": "036",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
+      "id": "psal-014-515476",
+      "date": "2027-04-13",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "High School of American Studies at Lehman College",
+      "event": null,
+      "round": null,
+      "homeAway": "away",
+      "location": "Williamsbridge Oval Tennis Courts",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515476",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515476",
+        "teamCode": "014",
         "sources": [
           "team"
         ]
@@ -11557,6 +11713,32 @@
       }
     },
     {
+      "id": "psal-014-515477",
+      "date": "2027-04-16",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Hunter College",
+      "event": null,
+      "round": null,
+      "homeAway": "home",
+      "location": "Williamsbridge Oval Tennis Courts",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515477",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515477",
+        "teamCode": "014",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
       "id": "psal-053-514418",
       "date": "2027-04-16",
       "time": "17:00",
@@ -11707,6 +11889,32 @@
         "gameId": "514975",
         "url": "https://www.psal.org/games/game-detail.aspx#040/514975",
         "teamCode": "040",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
+      "id": "psal-014-515481",
+      "date": "2027-04-20",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Beacon",
+      "event": null,
+      "round": null,
+      "homeAway": "home",
+      "location": "Williamsbridge Oval Tennis Courts",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515481",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515481",
+        "teamCode": "014",
         "sources": [
           "team"
         ]
@@ -12207,6 +12415,32 @@
       }
     },
     {
+      "id": "psal-014-515485",
+      "date": "2027-05-06",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Stuyvesant",
+      "event": null,
+      "round": null,
+      "homeAway": "home",
+      "location": "Williamsbridge Oval Tennis Courts",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515485",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515485",
+        "teamCode": "014",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
       "id": "psal-028-514817",
       "date": "2027-05-07",
       "time": "16:00",
@@ -12357,6 +12591,32 @@
         "gameId": "514821",
         "url": "https://www.psal.org/games/game-detail.aspx#028/514821",
         "teamCode": "028",
+        "sources": [
+          "team"
+        ]
+      }
+    },
+    {
+      "id": "psal-014-515487",
+      "date": "2027-05-10",
+      "time": "16:00",
+      "sport": "Tennis",
+      "gender": "Boys",
+      "level": "Varsity",
+      "opponent": "Aviation Career & Technical Education",
+      "event": null,
+      "round": null,
+      "homeAway": "away",
+      "location": "Astoria Park - Tennis 1",
+      "status": "scheduled",
+      "score": null,
+      "resultText": null,
+      "statusNote": null,
+      "psal": {
+        "sportCode": "014",
+        "gameId": "515487",
+        "url": "https://www.psal.org/games/game-detail.aspx#014/515487",
+        "teamCode": "014",
         "sources": [
           "team"
         ]
